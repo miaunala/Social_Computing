@@ -2,7 +2,7 @@
 
 ## generate_data.py
 
-This file executes a python script that collects data from Reddit posts that contain "bud light". Posts are fetched from the [PushshifAPI](https://github.com/pushshift/api) for any day in the specified time period. Comments from the posts are fetched using the [Reddit API](https://praw.readthedocs.io/en/stable/). Important fields from the posts and comments are written into .csv files.
+This file executes a python script that collects data from Reddit posts that contain "bud light". Posts are fetched from the [PushshiftAPI](https://github.com/pushshift/api) for any day in the specified time period. Comments from the posts are fetched using the [Reddit API](https://praw.readthedocs.io/en/stable/). Important fields from the posts and comments are written into .csv files.
 
 ### mentions_counter.csv
 
